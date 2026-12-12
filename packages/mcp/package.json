@@ -22,9 +22,9 @@
         "test": "pnpm --filter @vectorix/client build && node --import tsx --test tests/*.test.ts"
     },
     "dependencies": {
-        "@modelcontextprotocol/server": "2.4.0",
+        "@modelcontextprotocol/server": "2.5.0",
         "zod": "^4.6.5",
-        "@orpc/client": "^1.16.0"
+        "@orpc/client": "^1.17.3"
     },
     "devDependencies": {
         "@modelcontextprotocol/client": "2.4.0",
