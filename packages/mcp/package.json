@@ -27,14 +27,14 @@
         "@orpc/client": "^1.16.0"
     },
     "devDependencies": {
-        "@modelcontextprotocol/client": "2.4.0",
+        "@modelcontextprotocol/client": "2.5.0",
         "@repo/eslint-config": "workspace:*",
         "@repo/typescript-config": "workspace:*",
-        "@types/node": "^26.6.2",
-        "eslint": "^10.11.0",
-        "tsx": "^4.23.15",
+        "@types/node": "^26.6.12",
+        "eslint": "^10.17.0",
+        "tsx": "^4.23.16",
         "typescript": "npm:@typescript/typescript6@6.0.2",
-        "vite": "^8.3.5",
+        "vite": "^8.4.4",
         "@vectorix/client": "workspace:^"
     },
     "license": "Apache-2.0"
